@@ -11,9 +11,9 @@ Greetings, I’m a geospatial analyst with a focus on natural resources. I have 
 
 <h2>Featured Projects</h2>
 
-<!-- Predicting Harmful Algal Bloom Advisory Conditions in Oregon Waterbodies Using Sentinel-2 Imagery and Google Earth Engine -->
+<!-- Current Projects -->
 <p style="margin-top: 28px;">
-  <strong style="font-size: 1.15em;">Predicting Harmful Algal Bloom Advisory Conditions in Oregon Waterbodies</strong><br>
+  <strong style="font-size: 1.15em;">Predicting Harmful Algal Bloom Advisory Conditions in Oregon Waterbodies Using Sentinel-2 Imagery and Google Earth Engine</strong><br>
   <strong>Completed:</strong> December 2026 <br>
   A remote sensing study using Sentinel-2 imagery and Google Earth Engine to identify environmental conditions associated with harmful algal bloom advisories in Oregon lakes and reservoirs. <br>
   <strong>Tools:</strong> Google Earth Engine | Sentinel-2 | Machine Learning | GIS | Environmental Data Analysis <br>
