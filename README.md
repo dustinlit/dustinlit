@@ -170,7 +170,7 @@ Greetings, I’m a geospatial analyst with a focus on natural resources. I have 
 
 <p>
   <strong>GIS & Remote Sensing:</strong>
-  ArcGIS Pro | QGIS | Landsat/Sentinel | Terrain analysis
+  ArcGIS Pro | ArcGIS Online | Experience Builder | QGIS | Google Earth Engine | Landsat/Sentinel
 </p>
 
 <p>
@@ -181,6 +181,11 @@ Greetings, I’m a geospatial analyst with a focus on natural resources. I have 
 <p>
   <strong>Modeling & ML:</strong>
   Geospatial Data Wrangling | Random Forest | Spatial ML | Feature engineering
+</p>
+
+<p>
+  <strong>Application Development:</strong>
+  ArcGIS Experience Builder | Web Mapping | Dashboard Design | Data Visualization | Stakeholder-Focused GIS Applications
 </p>
 
 <p>
@@ -197,8 +202,8 @@ Greetings, I’m a geospatial analyst with a focus on natural resources. I have 
 <h2>Current Work</h2>
 
 <p>
-  <strong>LiDAR Workflow Development:</strong>
-  Building a workflow for canopy height modeling, terrain differencing, and forest structure metrics using LP360 and ArcGIS Pro.
+  <strong>GIS Application Development:</strong>
+  Designing and developing web-based GIS applications with ArcGIS Online and Experience Builder to support environmental analysis, planning, and stakeholder decision-making.
 </p>
 
 <p>
@@ -216,8 +221,5 @@ Greetings, I’m a geospatial analyst with a focus on natural resources. I have 
   Drawing on 15 years as a Medical Laboratory Scientist, applying rigorous quantitative methods, quality control discipline, and reproducible workflow design to geospatial and environmental analytics.
 </p>
 
-<p>
-  <strong>Portfolio Expansion:</strong>
-  Refining existing project documentation, home page layout, project summaries, and map presentations for a clean portfolio.
-</p>
+
 
