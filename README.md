@@ -9,15 +9,18 @@
 ## About Me
 Greetings, I’m a geospatial analyst with a focus on natural resources. I have a strong educational foundation in data science, GIS, and graduate‑level remote sensing. After over a decade in medical laboratory science, I transitioned into geospatial data science to focus on natural resource management, geospatial analytics, and clear technical communication. Recently, for remote sensing coursework at Penn State, I developed LiDAR workflows for wildfire‑affected forest structure in Oregon. This includes developing terrain models, canopy height metrics, and conducting environmental impact analysis. My strengths include wrangling data, building geospatial data science pipelines, LiDAR processing, and generating practical insights from complex, spatial data.
 
-<h2>Featured Projects</h2>
+<h2>Current Project</h2>
 
-<!-- Current Projects -->
 <p style="margin-top: 28px;">
   <strong style="font-size: 1.15em;">Predicting Harmful Algal Bloom Advisory Conditions in Oregon Waterbodies Using Sentinel-2 Imagery and Google Earth Engine</strong><br>
   <strong>Completed:</strong> December 2026 <br>
   A remote sensing study using Sentinel-2 imagery and Google Earth Engine to identify environmental conditions associated with harmful algal bloom advisories in Oregon lakes and reservoirs. <br>
   <strong>Tools:</strong> Google Earth Engine | Sentinel-2 | Machine Learning | GIS | Environmental Data Analysis <br>
   <strong>Focus:</strong> Harmful Algal Blooms | Water Quality Monitoring | Remote Sensing | Environmental Management <br>
+  <strong>Report:</strong>
+  <>
+    Predicting Harmful Algal Bloom Advisory Conditions in Oregon Waterbodies Using Sentinel-2 Imagery and Google Earth Engine
+  </a>
 </p>
 
 <p align="center">
@@ -25,6 +28,8 @@ Greetings, I’m a geospatial analyst with a focus on natural resources. I have 
   </p>
   
 <br>
+
+<h2>Featured Projects</h2>
 
 <!-- Cascade Connect -->
 <p style="margin-top: 28px;">
