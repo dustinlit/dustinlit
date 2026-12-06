@@ -11,10 +11,29 @@ Greetings, I’m a geospatial analyst with a focus on natural resources. I have 
 
 <h2>Featured Projects</h2>
 
+<!-- Predicting Harmful Algal Bloom Advisory Conditions in Oregon Waterbodies Using Sentinel-2 Imagery and Google Earth Engine -->
+<p style="margin-top: 28px;">
+  <strong style="font-size: 1.15em;">Predicting Harmful Algal Bloom Advisory Conditions in Oregon Waterbodies Using Sentinel-2 Imagery and Google Earth Engine</strong><br>
+  <strong>Completed: </strong> October 2026 <br>
+  An ArcGIS Online application that supports wildlife connectivity and land-use planning decisions in Linn County, Oregon <br>
+  <strong>Tools:</strong> ArcGIS Online Experience Builder | App Development | Wildlife Analysis | Stakeholder Collaboration <br>
+  <strong>Focus:</strong> Wildlife Connectivity | Urban Planning | Transportation Planning | Conservation Planning <br>
+  <strong>Application:</strong>
+  <a href="https://experience.arcgis.com/experience/2c17b6f3c3914d459ff3954169acb1ca">
+    Cascade Connect
+  </a>
+</p>
+
+<p align="center">
+  <img src="Cascade_Connect_app.jpg" width="320">
+  </p>
+  
+<br>
+
 <!-- Cascade Connect -->
 <p style="margin-top: 28px;">
   <strong style="font-size: 1.15em;">Cascade Connect</strong><br>
-  <strong>In Progress: </strong> October 2026 <br>
+  <strong>Completed: </strong> October 2026 <br>
   An ArcGIS Online application that supports wildlife connectivity and land-use planning decisions in Linn County, Oregon <br>
   <strong>Tools:</strong> ArcGIS Online Experience Builder | App Development | Wildlife Analysis | Stakeholder Collaboration <br>
   <strong>Focus:</strong> Wildlife Connectivity | Urban Planning | Transportation Planning | Conservation Planning <br>
@@ -63,6 +82,7 @@ Greetings, I’m a geospatial analyst with a focus on natural resources. I have 
 <p align="center">
   <img src="images/chm.jpg" width="520">
 </p>
+
 <!-- Atlanta Urban Growth -->
 <p style="margin-top: 28px;">
   <strong style="font-size: 1.15em;">Land‑Cover Classification and Change Detection of Urban Growth in the Atlanta Metropolitan Region (1999–2021)</strong><br>
