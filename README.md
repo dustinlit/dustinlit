@@ -11,6 +11,12 @@ Greetings, I'm a geospatial data scientist focused on remote sensing, GIS applic
 
 <a href="https://dustinlit.github.io/Geospatial-Map-Gallery/"> Map Gallery
 
+<p align="center">
+  <a href="https://dustinlit.github.io/Geospatial-Map-Gallery/">
+    <img src="https://img.shields.io/badge/Explore_My_Maps-Interactive_Gallery-2675A9?style=for-the-badge" alt="Explore My Maps"/>
+  </a>
+</p>
+
 <h2>Current Project</h2>
 
 <p style="margin-top: 28px;">
