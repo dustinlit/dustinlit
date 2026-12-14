@@ -18,7 +18,7 @@ Greetings, I'm a geospatial data scientist focused on remote sensing, GIS applic
   <strong>Tools:</strong> Google Earth Engine | Sentinel-2 | Machine Learning | GIS | Environmental Data Analysis <br>
   <strong>Focus:</strong> Harmful Algal Blooms | Water Quality Monitoring | Remote Sensing | Environmental Management <br>
   <strong>Report: </strong>  
-    <a href="https://experience.arcgis.com/experience/2c17b6f3c3914d459ff3954169acb1ca"> Predicting Harmful Algal Bloom Advisory Conditions in Oregon Waterbodies Using Sentinel-2 Imagery and Google Earth Engine
+    <a href="https://dustinlit.github.io/google-earth-engine-hab-advisory-oregon-sentinel2/"> Predicting Harmful Algal Bloom Advisory Conditions in Oregon Waterbodies Using Sentinel-2 Imagery and Google Earth Engine
   </a>
 </p>
 
