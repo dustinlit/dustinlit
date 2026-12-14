@@ -9,6 +9,8 @@
 ## About Me
 Greetings, I'm a geospatial data scientist focused on remote sensing, GIS application development, and natural resource management. My work combines satellite imagery, LiDAR, machine learning, and geospatial analytics to better understand environmental systems and support data-driven decision making. Drawing on more than 15 years of experience in medical laboratory science, I bring a rigorous analytical approach to building geospatial workflows, applications, and decision-support tools.
 
+<a href="https://dustinlit.github.io/Geospatial-Map-Gallery/"> Map Gallery
+
 <h2>Current Project</h2>
 
 <p style="margin-top: 28px;">
