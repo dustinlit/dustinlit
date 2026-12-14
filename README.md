@@ -17,7 +17,8 @@ Greetings, I'm a geospatial data scientist focused on remote sensing, GIS applic
   A remote sensing study using Sentinel-2 imagery and Google Earth Engine to identify environmental conditions associated with harmful algal bloom advisories in Oregon lakes and reservoirs. <br>
   <strong>Tools:</strong> Google Earth Engine | Sentinel-2 | Machine Learning | GIS | Environmental Data Analysis <br>
   <strong>Focus:</strong> Harmful Algal Blooms | Water Quality Monitoring | Remote Sensing | Environmental Management <br>
-  <strong>Report:</strong> In Progress
+  <strong>Report:</strong>  
+    <a href="https://experience.arcgis.com/experience/2c17b6f3c3914d459ff3954169acb1ca">
   </a>
 </p>
 
