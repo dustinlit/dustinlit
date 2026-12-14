@@ -8,27 +8,21 @@
 
 ## About Me
 Greetings, I'm a geospatial data scientist focused on remote sensing, GIS application development, and natural resource management. My work combines satellite imagery, LiDAR, machine learning, and geospatial analytics to better understand environmental systems and support data-driven decision making. Drawing on more than 15 years of experience in medical laboratory science, I bring a rigorous analytical approach to building geospatial workflows, applications, and decision-support tools.
+<br>
+<br>
 
-<a href="https://dustinlit.github.io/Geospatial-Map-Gallery/"> Map Gallery
 
-<p align="center">
+<p align="left">
   <a href="https://dustinlit.github.io/Geospatial-Map-Gallery/">
-    <img src="https://img.shields.io/badge/Explore_My_Maps-Interactive_Gallery-2675A9?style=for-the-badge" alt="Explore My Maps"/>
+    <img src="https://img.shields.io/badge/VIEW-GEOSPATIAL_MAP_GALLERY-176B5B?style=for-the-badge&logo=arcgis&logoColor=white" alt="Interactive Map Gallery"/>
   </a>
 </p>
 
-<p align="center">
-  <a href="https://dustinlit.github.io/Geospatial-Map-Gallery/">
-    <img src="https://img.shields.io/badge/VIEW-INTERACTIVE_MAP_GALLERY-176B5B?style=for-the-badge&logo=arcgis&logoColor=white" alt="Interactive Map Gallery"/>
+<p align="left">
+  <a href="https://github.com/dustinlit?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE-MY_GITHUB_REPOSITORIES-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Explore My GitHub Repositories"/>
   </a>
 </p>
-
-<p align="center">
-  <a href="https://dustinlit.github.io/Geospatial-Map-Gallery/">
-    🗺️ <strong>EXPLORE MY MAP GALLERY</strong> →
-  </a>
-</p>
-
 
 <h2>Current Project</h2>
 
