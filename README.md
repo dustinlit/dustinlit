@@ -11,19 +11,6 @@ Greetings, I'm a geospatial data scientist focused on remote sensing, GIS applic
 <br>
 <br>
 
-
-<p align="left">
-  <a href="https://dustinlit.github.io/Geospatial-Map-Gallery/">
-    <img src="https://img.shields.io/badge/VIEW-GEOSPATIAL_MAP_GALLERY-176B5B?style=for-the-badge&logo=arcgis&logoColor=white" alt="Interactive Map Gallery"/>
-  </a>
-</p>
-
-<p align="left">
-  <a href="https://github.com/dustinlit?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE-MY_GITHUB_REPOSITORIES-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Explore My GitHub Repositories"/>
-  </a>
-</p>
-
 <h2>Current Project</h2>
 
 <p style="margin-top: 28px;">
